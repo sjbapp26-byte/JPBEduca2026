@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "9101903641",
+    "firebase_url": "https://jpbeduca2026-default-rtdb.firebaseio.com",
+    "project_id": "jpbeduca2026",
+    "storage_bucket": "jpbeduca2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:9101903641:android:5099cf59f06db208ad6788",
+        "android_client_info": {
+          "package_name": "com.example.jpbeduca2026"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDL5Y-WOJ5Cl8pWvBfK9_lIPRcoi9B4B1k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
